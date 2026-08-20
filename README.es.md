@@ -1,9 +1,9 @@
-# WEB-PYME2
+# web-pyme-2-portfolio
 
 Aplicación web bilingüe tipo vitrina para mostrar productos artesanales, filtrar catálogo, ver detalle de producto y enviar consultas de contacto.
 
 ## Overview
-WEB-PYME2 es una aplicación frontend construida con React para presentar el catálogo de un pequeño negocio artesanal (“MS Hecho a Mano”). La app ofrece una experiencia de navegación tipo e-commerce sin proceso de compra: permite explorar productos, filtrarlos/buscarlos, abrir su detalle y enviar una consulta prellenada desde el formulario de contacto.
+web-pyme-2-portfolio es una aplicación frontend construida con React para presentar el catálogo de un pequeño negocio artesanal (“MS Hecho a Mano”). La app ofrece una experiencia de navegación tipo e-commerce sin proceso de compra: permite explorar productos, filtrarlos/buscarlos, abrir su detalle y enviar una consulta prellenada desde el formulario de contacto.
 
 Desde la perspectiva de arquitectura, es una **Single Page Application (SPA)** con enrutamiento del lado del cliente y datos locales en memoria. Actualmente se clasifica mejor como **prototipo / MVP temprano**: los flujos de interfaz están implementados, pero los datos de productos y contacto no están conectados a un backend.
 
@@ -62,7 +62,7 @@ El proyecto sigue una arquitectura frontend liviana basada en componentes:
 ### Pasos
 ```bash
 git clone <url-del-repo>
-cd WEB-PYME2
+cd web-pyme-2-portfolio
 npm install
 ```
 
@@ -90,7 +90,7 @@ npm run lint
 
 ## Project Structure
 ```text
-WEB-PYME2/
+web-pyme-2-portfolio/
 ├── src/
 │   ├── components/
 │   │   ├── About.tsx
